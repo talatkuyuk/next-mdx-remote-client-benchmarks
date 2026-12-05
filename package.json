@@ -1,0 +1,26 @@
+{
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "name": "nmrc-benchmarks",
+  "scripts": {
+    "setup": "node scripts/manage.mjs setup",
+    "versions": "node scripts/manage.mjs versions",
+    "update-nmrc": "node scripts/manage.mjs update",
+    "browser:install": "node scripts/manage.mjs browser-install",
+    "fixtures:check": "node scripts/manage.mjs fixtures-check",
+    "diagnostics": "node scripts/runner.mjs --diagnostics",
+    "bench": "node scripts/runner.mjs",
+    "bench:node": "node scripts/runner.mjs --group B1,B2,B3",
+    "bench:browser": "node scripts/runner.mjs --group B4,B5",
+    "bench:bundle": "node scripts/runner.mjs --group B6",
+    "bench:memory": "node scripts/runner.mjs --group B7",
+    "bench:all": "node scripts/runner.mjs",
+    "baseline": "node scripts/runner.mjs --baseline",
+    "compare": "node scripts/compare.mjs",
+    "selfcheck": "node scripts/selfcheck.mjs"
+  }
+}

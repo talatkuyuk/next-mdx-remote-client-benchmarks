@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "description": "Report contract v2; actual results are created only by the runner. v1 smoke reports are historical only.",
+  "reportRequired": [
+    "schemaVersion",
+    "nmrcVersion",
+    "status",
+    "profile",
+    "profileSettings",
+    "groups",
+    "machine",
+    "fixtureHash",
+    "harnessHash",
+    "environments",
+    "records",
+    "summary",
+    "diagnosticCount"
+  ],
+  "recordCommon": [
+    "id",
+    "fixture",
+    "environment",
+    "run",
+    "group"
+  ],
+  "timingRecord": [
+    "unit",
+    "batch",
+    "samples",
+    "medianMs",
+    "p95Ms",
+    "operationsPerSecond",
+    "minMs",
+    "maxMs"
+  ],
+  "diagnosticRecord": [
+    "observations"
+  ],
+  "bundleRecord": [
+    "rawBytes",
+    "minifiedBytes",
+    "gzipBytes",
+    "brotliBytes",
+    "polyfillModuleIncluded",
+    "nmrcModules",
+    "experimentalModulesIncluded",
+    "nmrcRenderedLengths"
+  ],
+  "memoryRecord": [
+    "operationsPerRound",
+    "rounds",
+    "retainedHeapDelta",
+    "warmupOperations"
+  ],
+  "statusValues": [
+    "running",
+    "complete",
+    "failed"
+  ],
+  "memorySummary": [
+    "heapKind",
+    "peakKind",
+    "baselineHeapBytes",
+    "peakObservedHeapBytes",
+    "retainedHeapBytes",
+    "retainedHeapDeltas",
+    "roundRetainedDeltas",
+    "operationsPerRound",
+    "warmupOperations"
+  ]
+}

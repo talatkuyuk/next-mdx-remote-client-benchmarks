@@ -1,0 +1,26 @@
+{
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "name": "nmrc-bench-react18",
+  "dependencies": {
+    "next-mdx-remote-client": "3.0.0-beta.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remark-gfm": "4.0.1",
+    "rehype-slug": "6.0.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8",
+    "@vitejs/plugin-react-swc": "4.3.3",
+    "@playwright/test": "1.65.2"
+  },
+  "scripts": {
+    "prepare:browser": "node generate.mjs",
+    "build": "npm run prepare:browser && vite build",
+    "start": "vite preview --host 127.0.0.1 --strictPort"
+  }
+}

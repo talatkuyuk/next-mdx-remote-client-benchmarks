@@ -1,0 +1,62 @@
+{
+  "esm.mdx": {
+    "bytes": 103,
+    "sha256": "7c0e5a5ce7c674065cff77f4e056318daeebfe973a7f7dedfba3ea8baa8f8859"
+  },
+  "execution-error.mdx": {
+    "bytes": 48,
+    "sha256": "e9ea08fbcf65601b748979cc6d21fe5f2f5420ccf99ab0dc9f9b6b23cb82384a"
+  },
+  "exports.mdx": {
+    "bytes": 60,
+    "sha256": "542bf084a158897f490571d087e0ab5c703bab970c9ef5a8d423f48bd526da34"
+  },
+  "fixture-import.mjs": {
+    "bytes": 44,
+    "sha256": "d459986f69ed71b9ecc066b217ba59af225a940a43ea549a4d22ebc7551bec72"
+  },
+  "frontmatter.mdx": {
+    "bytes": 89,
+    "sha256": "cb889b0feccd15937c618db5313d3e7be6d92cb80f0408b3188baa347dee0088"
+  },
+  "invalid.mdx": {
+    "bytes": 29,
+    "sha256": "2c7cb410e1ed38fe092494baa8d67ca7ff7160012d8d4c0ef5fef0862605bfa4"
+  },
+  "jsx-m.mdx": {
+    "bytes": 8588,
+    "sha256": "7a66bb3b03c3c17eee4c79e49a2858128a170e2948d743909ae427b8cc8d9db7"
+  },
+  "lifecycle.mdx": {
+    "bytes": 409,
+    "sha256": "a5cf28398926b6aa36785e0b9b6fc521af30f16ddedcfed65047b86fa78a1d1c"
+  },
+  "markdown-l.mdx": {
+    "bytes": 51200,
+    "sha256": "83d8ed25ab47ae6076ce9e87f127d13aa497f3c23a1fe6336a51fb48f9512066"
+  },
+  "markdown-m.mdx": {
+    "bytes": 10240,
+    "sha256": "c20d64d7753807be137805942def53aaed24bfceb9dba4afe99f6423403084e1"
+  },
+  "markdown-s.mdx": {
+    "bytes": 2048,
+    "sha256": "9307ae0a6e1e605ec0e5a3df02d866f40c4c866948745028e3c625eac644992f"
+  },
+  "markdown-xl.mdx": {
+    "bytes": 204800,
+    "sha256": "9d93b64f84dafd3cd9c019bf9282cf6a702101f781cd047e08fcc0990ed770b6"
+  },
+  "markdown-xs.mdx": {
+    "bytes": 256,
+    "sha256": "cf7fc993e7ea3dfbcb8d8fb27b7265928da5cabf69369fa623386318ac5ec04b"
+  },
+  "plugins.mdx": {
+    "bytes": 58,
+    "sha256": "5e9a6f416b3bb566e7345b0bb2396bcbf79d744f6ef92c7e342630eab70ccaca"
+  },
+  "render-error.mdx": {
+    "bytes": 30,
+    "sha256": "20d29a3405bc40364afbc7921df37a4a57329d5e56df0f846f6e1cb36294e76b"
+  }
+}

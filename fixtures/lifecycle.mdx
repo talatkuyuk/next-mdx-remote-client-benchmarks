@@ -1,0 +1,15 @@
+export const execution = trackExecution()
+
+# NMRC benchmark
+
+<Counter />
+
+<span data-testid="scope">{value}</span>
+
+<span data-testid="frontmatter">{frontmatter.label}</span>
+
+<Panel />
+
+<span data-testid="nested">{frontmatter.nested?.value}</span>
+
+<span data-testid="extra">{typeof extra === 'undefined' ? '' : typeof extra === 'function' ? extra() : typeof extra === 'object' ? extra.value : extra}</span>
