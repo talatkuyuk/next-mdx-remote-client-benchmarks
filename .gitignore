@@ -4,3 +4,12 @@ dist/
 results/*
 !results/.gitkeep
 *.tsbuildinfo
+
+# Local machine and credential files
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.npmrc
+coverage/
